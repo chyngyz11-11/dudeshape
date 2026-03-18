@@ -1,11 +1,11 @@
 <!DOCTYPE html>
+
 <html lang="en">
 
 <head>
   <meta charset="UTF-8">
   <title>Dudeshape</title>
   <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -14,15 +14,15 @@
     <div class="container nav">
       <h2>Dudeshape</h2>
       <nav>
-        <a href="#">Home</a>
-        <a href="#">Products</a>
-        <a href="#">About</a>
-        <a href="#">Contact</a>
+        <a href="#" data-link="home">Home</a>
+        <a href="#" data-link="products">Products</a>
+        <a href="#" data-link="about">About</a>
+        <a href="#" data-link="contact">Contact</a>
       </nav>
     </div>
   </header>
 
-  <section class="hero container">
+  <section class="hero container" id="home">
     <div class="hero-text">
       <h1>Get Your Best Cosmetic Products Here</h1>
       <p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
@@ -40,28 +40,26 @@
     <span>FedEx</span>
   </section>
 
-  <section class="products container">
+  <section class="products container" id="products">
     <div class="title">
       <h2>Our Popular Product</h2>
-      <a href="#">Discover Our Products →</a>
+      <a href="#">Discover Our Products</a>
     </div>
-
     <div class="cards">
       <div class="card">
         <img src="vvv.png">
         <h3>Cosmetic products</h3>
-        <p>Lorem ipsum is simply dummy text.</p>
+        <p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
         <div class="card-bottom">
           <button class="btn">Buy Now</button>
           <button class="btn-light">Add To Cart</button>
           <span>$120</span>
         </div>
       </div>
-
       <div class="card">
         <img src="lll.png">
         <h3>Cosmetic products</h3>
-        <p>Lorem ipsum is simply dummy text.</p>
+        <p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
         <div class="card-bottom">
           <button class="btn">Buy Now</button>
           <button class="btn-light">Add To Cart</button>
@@ -71,8 +69,7 @@
     </div>
   </section>
 
-
-  <section class="stats container">
+  <section class="stats">
     <div>
       <h3>100%</h3>
       <p>Organic Products</p>
@@ -87,10 +84,11 @@
     </div>
   </section>
 
-  <section class="about container">
+  <section class="about container" id="about">
     <div>
       <h2>The Perfect Beauty Of You</h2>
-      <p>Lorem ipsum is simply dummy text of the printing industry.</p>
+      <p>Lorem ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+      <p>It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged.</p>
       <button class="btn">Shop Now</button>
     </div>
     <img src="kkk.png">
@@ -99,13 +97,14 @@
   <section class="review container">
     <img src="ggg.png" class="avatar">
     <div>
-      <h3>Amazing Cosmetic </h3>
-      <p>Lorem ipsum has been the industry's standard dummy text ever since the 1500s.</p>
+      <h3>Amazing Cosmetic</h3>
+      <p>Lorem ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</p>
       <strong>Rusmin Islam</strong>
+      <span>Designer</span>
     </div>
   </section>
 
-  <section class="subscribe container">
+  <section class="subscribe" id="contact">
     <h3>Subscribe to Get Our Latest News</h3>
     <div class="form">
       <input type="text" placeholder="Enter email">
@@ -117,7 +116,7 @@
     <div class="container footer-grid">
       <div>
         <h3>Dudeshape</h3>
-        <p>Lorem ipsum is simply dummy text.</p>
+        <p>Lorem ipsum is simply dummy text of the printing and typesetting industry.</p>
       </div>
       <div>
         <h4>Quick Link</h4>
@@ -132,6 +131,8 @@
       </div>
     </div>
   </footer>
+
+  <script src="app.js"></script>
 
 </body>
 
